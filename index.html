@@ -19,7 +19,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/icon.png" alt="">Axiscript</a>
-    <a class="btn small" href="#join">Save my spot</a>
+    <a class="btn small" href="https://app.axiscript.com">Sign up</a>
   </div>
 </header>
 
@@ -33,7 +33,7 @@
       <p class="device-note"><span class="tablet-badge"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18.2" cy="12" r="0.9" fill="currentColor"/></svg>Best on tablet</span> Works on your phone, tablet, & laptop. One account, three devices.</p>
       <p class="app-links"><a href="https://app.axiscript.com">Open the web app</a><a href="https://app.axiscript.com/download">Download for Android</a></p>
       <div class="cta">
-        <a class="btn" href="#join">Save my spot</a>
+        <a class="btn" href="https://app.axiscript.com">Sign up</a>
       </div>
     </div>
   </div>
@@ -187,7 +187,7 @@ Departed site at 5:30 PM.</pre>
       <article class="plan">
         <h3>Axiscript</h3>
         <div class="price">$19.99<small>/mo</small></div>
-        <p class="plan-line rate">or $199/yr (two months free)</p>
+        <p class="plan-line rate">or $199.99/yr (two months free)</p>
       </article>
     </div>
     <p class="trial-line">Every plan starts with a 14-day free trial. Cancel before the trial ends and you won’t be charged.</p>
@@ -195,52 +195,15 @@ Departed site at 5:30 PM.</pre>
 </section>
 
 <section class="band alt" id="join">
-  <div class="wrap split">
+  <div class="wrap">
     <div>
-      <span class="eyebrow">Waitlist</span>
-      <h2>Get the invite first.</h2>
-      <p class="intro">Joining is free. It doesn’t lock in a price or hold a spot.</p>
+      <span class="eyebrow">Sign up</span>
+      <h2>Accounts are open in the United States.</h2>
+      <p class="intro">Create an account at <a href="https://app.axiscript.com">app.axiscript.com</a>.</p>
+      <div class="cta">
+        <a class="btn" href="https://app.axiscript.com">Sign up</a>
+      </div>
     </div>
-    <form id="waitlist-form" novalidate>
-      <div id="waitlist-fields" class="waitlist-fields">
-        <div>
-          <label for="waitlist-email">Email</label>
-          <input id="waitlist-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="320" required placeholder="you@company.com">
-        </div>
-        <div>
-          <label for="waitlist-name">Name <span class="optional">(optional)</span></label>
-          <input id="waitlist-name" name="waitlist_name" type="text" autocomplete="name" maxlength="120" placeholder="Your name">
-        </div>
-        <fieldset>
-          <legend>What work do you do? <span class="optional">(optional)</span></legend>
-          <div class="radios">
-            <label><input type="radio" name="work_type" value="Midstream"> Midstream</label>
-            <label><input type="radio" name="work_type" value="Transmission"> Transmission</label>
-            <label><input type="radio" name="work_type" value="Distribution"> Distribution</label>
-            <label><input type="radio" name="work_type" value="Other"> Other</label>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>How do you send your daily reports? <span class="optional">(optional)</span></legend>
-          <div class="radios device-choices">
-            <label><input type="checkbox" name="report_devices" value="Phone"> Phone</label>
-            <label><input type="checkbox" name="report_devices" value="Tablet"> Tablet</label>
-            <label><input type="checkbox" name="report_devices" value="Laptop"> Laptop</label>
-          </div>
-        </fieldset>
-        <div class="hp" aria-hidden="true">
-          <label for="waitlist-company">Company website</label>
-          <input id="waitlist-company" name="company_website" type="text" tabindex="-1" autocomplete="off">
-        </div>
-        <p id="waitlist-status" class="waitlist-status" role="status" aria-live="polite"></p>
-        <button class="btn" id="waitlist-submit" type="submit">Save my spot</button>
-      </div>
-      <div id="waitlist-success" class="form-success" hidden tabindex="-1">
-        <h3>You’re on the list.</h3>
-        <p>We’ll email you when it’s time to download.</p>
-      </div>
-      <p class="form-note">We’ll only email you about Axiscript’s launch. No spam, unsubscribe anytime.</p>
-    </form>
   </div>
 </section>
 </main>
@@ -262,7 +225,5 @@ document.querySelectorAll(".app-pane").forEach(function (pane) {
   window.addEventListener("resize", check);
 });
 </script>
-<script src="assets/waitlist-config.js"></script>
-<script src="assets/waitlist.js"></script>
 </body>
 </html>
