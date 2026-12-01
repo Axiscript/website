@@ -195,52 +195,15 @@ Departed site at 5:30 PM.</pre>
 </section>
 
 <section class="band alt" id="join">
-  <div class="wrap split">
+  <div class="wrap">
     <div>
       <span class="eyebrow">Sign up</span>
       <h2>Accounts are open in the United States.</h2>
       <p class="intro">Create an account at <a href="https://app.axiscript.com">app.axiscript.com</a>.</p>
+      <div class="cta">
+        <a class="btn" href="https://app.axiscript.com">Sign up</a>
+      </div>
     </div>
-    <form id="waitlist-form" novalidate>
-      <div id="waitlist-fields" class="waitlist-fields">
-        <div>
-          <label for="waitlist-email">Email</label>
-          <input id="waitlist-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="320" required placeholder="you@company.com">
-        </div>
-        <div>
-          <label for="waitlist-name">Name <span class="optional">(optional)</span></label>
-          <input id="waitlist-name" name="waitlist_name" type="text" autocomplete="name" maxlength="120" placeholder="Your name">
-        </div>
-        <fieldset>
-          <legend>What work do you do? <span class="optional">(optional)</span></legend>
-          <div class="radios">
-            <label><input type="radio" name="work_type" value="Midstream"> Midstream</label>
-            <label><input type="radio" name="work_type" value="Transmission"> Transmission</label>
-            <label><input type="radio" name="work_type" value="Distribution"> Distribution</label>
-            <label><input type="radio" name="work_type" value="Other"> Other</label>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>How do you send your daily reports? <span class="optional">(optional)</span></legend>
-          <div class="radios device-choices">
-            <label><input type="checkbox" name="report_devices" value="Phone"> Phone</label>
-            <label><input type="checkbox" name="report_devices" value="Tablet"> Tablet</label>
-            <label><input type="checkbox" name="report_devices" value="Laptop"> Laptop</label>
-          </div>
-        </fieldset>
-        <div class="hp" aria-hidden="true">
-          <label for="waitlist-company">Company website</label>
-          <input id="waitlist-company" name="company_website" type="text" tabindex="-1" autocomplete="off">
-        </div>
-        <p id="waitlist-status" class="waitlist-status" role="status" aria-live="polite"></p>
-        <button class="btn" id="waitlist-submit" type="submit">Send</button>
-      </div>
-      <div id="waitlist-success" class="form-success" hidden tabindex="-1">
-        <h3>Thanks.</h3>
-        <p>You can also create an account now at <a href="https://app.axiscript.com">app.axiscript.com</a>.</p>
-      </div>
-      <p class="form-note">We’ll only email you about Axiscript. No spam, unsubscribe anytime.</p>
-    </form>
   </div>
 </section>
 </main>
@@ -262,7 +225,5 @@ document.querySelectorAll(".app-pane").forEach(function (pane) {
   window.addEventListener("resize", check);
 });
 </script>
-<script src="assets/waitlist-config.js"></script>
-<script src="assets/waitlist.js"></script>
 </body>
 </html>
